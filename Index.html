@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tripadvisor: Over a billion reviews &amp; contributions for Hotels, Flights, Restaurants</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ 
+  <header class="header">
+    <div class="container header-container">
+      <div class="header-left">
+        <a href="#" class="logo">
+          
+          <div class="logo-icon">
+            <svg viewBox="0 0 100 68" width="40" height="28" fill="currentColor">
+             
+              <circle cx="28" cy="34" r="24" fill="#00AA6C"/>
+              <circle cx="28" cy="34" r="16" fill="#FFFFFF"/>
+              <circle cx="28" cy="34" r="8" fill="#000000"/>
+              <circle cx="25" cy="31" r="3" fill="#FFFFFF"/>
+             
+              <circle cx="72" cy="34" r="24" fill="#00AA6C"/>
+              <circle cx="72" cy="34" r="16" fill="#FFFFFF"/>
+              <circle cx="72" cy="34" r="8" fill="#000000"/>
+              <circle cx="69" cy="31" r="3" fill="#FFFFFF"/>
+             
+              <polygon points="50,30 45,44 55,44" fill="#000000"/>
+              <path d="M 8 18 Q 28 8 50 22 Q 72 8 92 18 Q 80 4 50 14 Q 20 4 8 18 Z" fill="#000000"/>
+            </svg>
+          </div>
+          <span class="logo-text">Tripadvisor</span>
+        </a>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#discover" class="nav-link"><i class="fa-regular fa-compass"></i> Discover</a>
+        <a href="#trips" class="nav-link"><i class="fa-regular fa-heart"></i> Trips</a>
+        <a href="#review" class="nav-link"><i class="fa-regular fa-pen-to-square"></i> Review</a>
+        <a href="#forums" class="nav-link"><i class="fa-regular fa-comments"></i> Forums</a>
+      </nav>
+
+      <div class="header-right">
+        <button class="icon-btn" title="Select Currency">
+          <i class="fa-solid fa-dollar-sign"></i>
+          <span>USD</span>
+        </button>
+        <button class="icon-btn" title="Select Language">
+          <i class="fa-solid fa-globe"></i>
+        </button>
+        <button class="btn btn-dark btn-signin">Sign In</button>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO & SEARCH SECTION ================= -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <h1 class="hero-title">Where to?</h1>
+      <p class="hero-subtitle">Search millions of hotels, restaurants, things to do, and travel guides.</p>
+
+      <!-- Category Navigation Tabs -->
+      <div class="search-tabs">
+        <button class="tab-btn active">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span>Search All</span>
+        </button>
+        <button class="tab-btn">
+          <i class="fa-solid fa-hotel"></i>
+          <span>Hotels</span>
+        </button>
+        <button class="tab-btn">
+          <i class="fa-solid fa-ticket"></i>
+          <span>Things to Do</span>
+        </button>
+        <button class="tab-btn">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Restaurants</span>
+        </button>
+        <button class="tab-btn">
+          <i class="fa-solid fa-plane"></i>
+          <span>Flights</span>
+        </button>
+        <button class="tab-btn">
+          <i class="fa-solid fa-house-chimney-window"></i>
+          <span>Holiday Homes</span>
+        </button>
+      </div>
+
+      <!-- Main Search Bar -->
+      <div class="search-box-wrapper">
+        <form class="search-box" action="#" method="get" onsubmit="event.preventDefault();">
+          <div class="search-input-group">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" class="search-input" placeholder="Places to go, things to do, hotels..." />
+          </div>
+          <button type="submit" class="btn btn-primary search-submit-btn">
+            <span>Search</span>
+            <i class="fa-solid fa-arrow-right search-btn-icon"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Quick Category Pills / Shortcuts -->
+      <div class="quick-shortcuts">
+        <a href="#hotels" class="shortcut-pill">
+          <i class="fa-solid fa-bed"></i> Top Rated Hotels
+        </a>
+        <a href="#attractions" class="shortcut-pill">
+          <i class="fa-solid fa-camera"></i> Popular Attractions
+        </a>
+        <a href="#dining" class="shortcut-pill">
+          <i class="fa-solid fa-champagne-glasses"></i> Food &amp; Dining
+        </a>
+        <a href="#destinations" class="shortcut-pill">
+          <i class="fa-solid fa-umbrella-beach"></i> Beach Getaways
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROMO / AI TRIP BUILDER BANNER ================= -->
+  <section class="promo-banner-section">
+    <div class="container">
+      <div class="promo-card">
+        <div class="promo-content">
+          <span class="badge badge-ai"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Powered</span>
+          <h2>Build your dream itinerary in seconds</h2>
+          <p>Get personalized recommendations curated from over 1 billion real traveler reviews.</p>
+          <a href="#" class="btn btn-dark promo-btn">Start a Trip <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="promo-visual">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Travel map and passport planning" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAVELERS' CHOICE BEST OF THE BEST ================= -->
+  <section class="section travelers-choice-section" id="discover">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="tc-badge-pill">
+            <i class="fa-solid fa-award"></i> Travelers' Choice 2026
+          </div>
+          <h2 class="section-title">Best of the Best Destinations</h2>
+          <p class="section-subtitle">Top 1% of places worldwide, ranked and celebrated by millions of globetrotters.</p>
+        </div>
+        <a href="#" class="view-all-link">See all winners <i class="fa-solid fa-chevron-right"></i></a>
+      </div>
+
+      <div class="cards-grid grid-4">
+        <!-- Card 1: Bali -->
+        <div class="travel-card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali, Indonesia" />
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+            <span class="card-tag">#1 World Destination</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Bali, Indonesia</h3>
+            <p class="card-desc">Lush tropical rainforests, ancient cliffside temples, and world-class surfing beaches.</p>
+            <div class="rating-box">
+              <div class="bubbles" title="5.0 of 5 bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">48,920 reviews</span>
+            </div>
+            <div class="card-footer-info">
+              <span class="price-hint">Stays from <strong>$45/night</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Paris -->
+        <div class="travel-card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Paris, France" />
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+            <span class="card-tag">Top Culture Pick</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Paris, France</h3>
+            <p class="card-desc">Iconic landmarks, Michelin-starred bistros, haute couture, and art along the River Seine.</p>
+            <div class="rating-box">
+              <div class="bubbles" title="4.9 of 5 bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">62,340 reviews</span>
+            </div>
+            <div class="card-footer-info">
+              <span class="price-hint">Stays from <strong>$120/night</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Tokyo -->
+        <div class="travel-card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=600&q=80" alt="Tokyo, Japan" />
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+            <span class="card-tag">Culinary Capital</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Tokyo, Japan</h3>
+            <p class="card-desc">Futuristic skyscrapers, serene Shinto shrines, unmatched street ramen, and neon lights.</p>
+            <div class="rating-box">
+              <div class="bubbles" title="5.0 of 5 bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">39,110 reviews</span>
+            </div>
+            <div class="card-footer-info">
+              <span class="price-hint">Stays from <strong>$85/night</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Rome -->
+        <div class="travel-card">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80" alt="Rome, Italy" />
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+            <span class="card-tag">Historic Icon</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Rome, Italy</h3>
+            <p class="card-desc">Walk among the Colosseum, toss a coin in the Trevi Fountain, and savor handmade gelato.</p>
+            <div class="rating-box">
+              <div class="bubbles" title="4.9 of 5 bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">55,800 reviews</span>
+            </div>
+            <div class="card-footer-info">
+              <span class="price-hint">Stays from <strong>$95/night</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TOP EXPERIENCES & TOURS ================= -->
+  <section class="section experiences-section" id="trips">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Top Experiences on Tripadvisor</h2>
+          <p class="section-subtitle">Unforgettable guided tours, adventure activities, and bucket-list excursions.</p>
+        </div>
+        <a href="#" class="view-all-link">Explore all tours <i class="fa-solid fa-chevron-right"></i></a>
+      </div>
+
+      <div class="cards-grid grid-3">
+        <!-- Tour 1 -->
+        <div class="experience-card">
+          <div class="exp-image-wrap">
+            <img src="https://images.unsplash.com/photo-1520939817895-060bdef4dc1b?auto=format&fit=crop&w=700&q=80" alt="Colosseum Skip-the-line Tour" />
+            <span class="badge-exp-badge">Likely to Sell Out</span>
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="exp-body">
+            <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Rome, Italy</span>
+            <h3 class="exp-title">Colosseum, Roman Forum &amp; Palatine Hill Priority Access Guided Tour</h3>
+            <div class="rating-box">
+              <div class="bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">14,230 reviews</span>
+            </div>
+            <div class="exp-perks">
+              <span><i class="fa-solid fa-clock"></i> 3 Hours</span>
+              <span><i class="fa-solid fa-check"></i> Free Cancellation</span>
+            </div>
+            <div class="exp-price-row">
+              <div>
+                <span class="from-text">from</span>
+                <span class="exp-price">$54</span>
+                <span class="per-adult">per adult</span>
+              </div>
+              <button class="btn btn-outline">Check Availability</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tour 2 -->
+        <div class="experience-card">
+          <div class="exp-image-wrap">
+            <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=700&q=80" alt="Bali Waterfalls and Volcano" />
+            <span class="badge-exp-badge green">Best Seller</span>
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="exp-body">
+            <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Ubud, Bali</span>
+            <h3 class="exp-title">Bali Hidden Waterfalls, Sacred Monkey Forest &amp; Rice Terraces Private Day Tour</h3>
+            <div class="rating-box">
+              <div class="bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">9,812 reviews</span>
+            </div>
+            <div class="exp-perks">
+              <span><i class="fa-solid fa-clock"></i> 8-10 Hours</span>
+              <span><i class="fa-solid fa-check"></i> Hotel Pickup</span>
+            </div>
+            <div class="exp-price-row">
+              <div>
+                <span class="from-text">from</span>
+                <span class="exp-price">$38</span>
+                <span class="per-adult">per adult</span>
+              </div>
+              <button class="btn btn-outline">Check Availability</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tour 3 -->
+        <div class="experience-card">
+          <div class="exp-image-wrap">
+            <img src="https://images.unsplash.com/photo-1509299349698-dd22323b5963?auto=format&fit=crop&w=700&q=80" alt="Eiffel Tower and Seine River Cruise" />
+            <span class="badge-exp-badge">Top Rated</span>
+            <button class="card-wishlist-btn" title="Save to Trips"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="exp-body">
+            <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Paris, France</span>
+            <h3 class="exp-title">Eiffel Tower Direct Summit Access &amp; 1-Hour Scenic Seine River Cruise</h3>
+            <div class="rating-box">
+              <div class="bubbles">
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+                <span class="bubble filled"></span>
+              </div>
+              <span class="rating-count">19,450 reviews</span>
+            </div>
+            <div class="exp-perks">
+              <span><i class="fa-solid fa-clock"></i> 2.5 Hours</span>
+              <span><i class="fa-solid fa-check"></i> Mobile Ticket</span>
+            </div>
+            <div class="exp-price-row">
+              <div>
+                <span class="from-text">from</span>
+                <span class="exp-price">$72</span>
+                <span class="per-adult">per adult</span>
+              </div>
+              <button class="btn btn-outline">Check Availability</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= POPULAR DESTINATIONS MOSAIC ================= -->
+  <section class="section destination-explore-section" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Scenic Getaways &amp; Trending Places</h2>
+          <p class="section-subtitle">Find your next favorite escape from pristine beaches to mountain retreats.</p>
+        </div>
+      </div>
+
+      <div class="destination-mosaic">
+        <!-- Mosaic item 1 (Large) -->
+        <a href="#" class="mosaic-item mosaic-large">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1000&q=80" alt="Santorini, Greece" />
+          <div class="mosaic-overlay">
+            <span class="mosaic-tag">Mediterranean Dream</span>
+            <h3 class="mosaic-title">Santorini, Greece</h3>
+            <p>Whitewashed villas, volcanic beaches, and magical sunsets.</p>
+          </div>
+        </a>
+
+        <!-- Mosaic item 2 -->
+        <a href="#" class="mosaic-item">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubai, UAE" />
+          <div class="mosaic-overlay">
+            <span class="mosaic-tag">Luxury &amp; Desert</span>
+            <h3 class="mosaic-title">Dubai, UAE</h3>
+          </div>
+        </a>
+
+        <!-- Mosaic item 3 -->
+        <a href="#" class="mosaic-item">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="Kyoto, Japan" />
+          <div class="mosaic-overlay">
+            <span class="mosaic-tag">Ancient Heritage</span>
+            <h3 class="mosaic-title">Kyoto, Japan</h3>
+          </div>
+        </a>
+
+        <!-- Mosaic item 4 -->
+        <a href="#" class="mosaic-item">
+          <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80" alt="Amalfi Coast, Italy" />
+          <div class="mosaic-overlay">
+            <span class="mosaic-tag">Coastal Paradise</span>
+            <h3 class="mosaic-title">Amalfi Coast, Italy</h3>
+          </div>
+        </a>
+
+        <!-- Mosaic item 5 -->
+        <a href="#" class="mosaic-item">
+          <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=600&q=80" alt="Sydney, Australia" />
+          <div class="mosaic-overlay">
+            <span class="mosaic-tag">Harbour Life</span>
+            <h3 class="mosaic-title">Sydney, Australia</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAVELER STORIES & REVIEWS ================= -->
+  <section class="section reviews-section" id="review">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Trusted by Travelers Worldwide</h2>
+        <p class="section-subtitle">Real opinions, genuine ratings, and verified community advice.</p>
+      </div>
+
+      <div class="cards-grid grid-3">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Traveler Sarah" class="reviewer-avatar" />
+            <div>
+              <h4 class="reviewer-name">Sarah Jenkins</h4>
+              <span class="reviewer-location">London, UK • 42 reviews</span>
+            </div>
+          </div>
+          <div class="bubbles mb-2">
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+          </div>
+          <h4 class="review-quote-title">"Our stay in Ubud was absolutely magical!"</h4>
+          <p class="review-quote">
+            "Tripadvisor's Travelers' Choice recommendations were spot on. The villa was breathtaking and booking our tours in advance saved us so much time and hassle."
+          </p>
+          <div class="review-meta">Reviewed for <em>Kayon Jungle Resort</em></div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Traveler Marco" class="reviewer-avatar" />
+            <div>
+              <h4 class="reviewer-name">Marco Rossi</h4>
+              <span class="reviewer-location">Milan, Italy • 78 reviews</span>
+            </div>
+          </div>
+          <div class="bubbles mb-2">
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+          </div>
+          <h4 class="review-quote-title">"Flawless skip-the-line experience in Rome"</h4>
+          <p class="review-quote">
+            "The priority Colosseum tour allowed our family to bypass 2 hours in line. The guide's knowledge of Roman history kept our teenage kids deeply fascinated."
+          </p>
+          <div class="review-meta">Reviewed for <em>Colosseum Priority Tour</em></div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="Traveler Elena" class="reviewer-avatar" />
+            <div>
+              <h4 class="reviewer-name">Elena Rostova</h4>
+              <span class="reviewer-location">Berlin, Germany • 51 reviews</span>
+            </div>
+          </div>
+          <div class="bubbles mb-2">
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+            <span class="bubble filled"></span>
+          </div>
+          <h4 class="review-quote-title">"Found the best local ramen spots in Tokyo"</h4>
+          <p class="review-quote">
+            "I always trust the user photos and ratings on Tripadvisor before picking restaurants abroad. We had the most authentic culinary journey in Shinjuku!"
+          </p>
+          <div class="review-meta">Reviewed for <em>Tokyo Foodie Exploration</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= APP DOWNLOAD / CALL TO ACTION ================= -->
+  <section class="app-cta-section">
+    <div class="container app-cta-container">
+      <div class="app-cta-text">
+        <h2>Get the free Tripadvisor App</h2>
+        <p>Book on the go, view offline saved guides, and get real-time price drop alerts wherever you are.</p>
+        <div class="app-store-buttons">
+          <a href="#" class="store-badge"><i class="fa-brands fa-apple"></i> <div><span>Download on the</span><strong>App Store</strong></div></a>
+          <a href="#" class="store-badge"><i class="fa-brands fa-google-play"></i> <div><span>GET IT ON</span><strong>Google Play</strong></div></a>
+        </div>
+      </div>
+      <div class="app-cta-visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <i class="fa-solid fa-location-dot"></i> Explore Nearby
+            </div>
+            <div class="phone-card">
+              <div class="phone-card-img" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=300&q=80');"></div>
+              <div class="phone-card-txt">
+                <strong>Eiffel Tower</strong>
+                <div class="bubbles small">
+                  <span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span>
+                </div>
+              </div>
+            </div>
+            <div class="phone-card">
+              <div class="phone-card-img" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=300&q=80');"></div>
+              <div class="phone-card-txt">
+                <strong>Ubud Bali Sanctuary</strong>
+                <div class="bubbles small">
+                  <span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span><span class="bubble filled"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <h4 class="footer-heading">About Tripadvisor</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Press &amp; Media</a></li>
+            <li><a href="#">Resources and Policies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Trust &amp; Safety</a></li>
+            <li><a href="#">Investor Relations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#">Write a review</a></li>
+            <li><a href="#">Add a Place</a></li>
+            <li><a href="#">Join the Travel Forum</a></li>
+            <li><a href="#">Travelers' Choice 2026</a></li>
+            <li><a href="#">GreenLeaders</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Do Business With Us</h4>
+          <ul class="footer-links">
+            <li><a href="#">Owners &amp; DMOs</a></li>
+            <li><a href="#">Business Advantage</a></li>
+            <li><a href="#">Sponsored Placements</a></li>
+            <li><a href="#">Advertise with Us</a></li>
+            <li><a href="#">Access our Content API</a></li>
+            <li><a href="#">Affiliate Program</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Sites & Apps -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Tripadvisor Sites</h4>
+          <p class="footer-subtext">Discover our travel network:</p>
+          <ul class="footer-links">
+            <li><a href="#">Book tours on Viator</a></li>
+            <li><a href="#">Cruise Critic</a></li>
+            <li><a href="#">TheFork Restaurant Bookings</a></li>
+            <li><a href="#">Tripadvisor Vacation Rentals</a></li>
+          </ul>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <div class="footer-logo">
+            <svg viewBox="0 0 100 68" width="32" height="22" fill="#00AA6C">
+              <circle cx="28" cy="34" r="24" fill="#00AA6C"/>
+              <circle cx="28" cy="34" r="16" fill="#FFFFFF"/>
+              <circle cx="28" cy="34" r="8" fill="#000000"/>
+              <circle cx="72" cy="34" r="24" fill="#00AA6C"/>
+              <circle cx="72" cy="34" r="16" fill="#FFFFFF"/>
+              <circle cx="72" cy="34" r="8" fill="#000000"/>
+              <polygon points="50,30 45,44 55,44" fill="#000000"/>
+              <path d="M 8 18 Q 28 8 50 22 Q 72 8 92 18 Q 80 4 50 14 Q 20 4 8 18 Z" fill="#000000"/>
+            </svg>
+            <span>&copy; 2026 Tripadvisor LLC All rights reserved.</span>
+          </div>
+          <div class="legal-links">
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy &amp; Cookies Statement</a>
+            <a href="#">Cookie Consent</a>
+            <a href="#">Site Map</a>
+            <a href="#">How the Site Works</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom-right">
+          <div class="select-group">
+            <select aria-label="Currency selector" class="footer-select">
+              <option value="USD">$ USD</option>
+              <option value="EUR">&euro; EUR</option>
+              <option value="GBP">&pound; GBP</option>
+              <option value="INR">&#8377; INR</option>
+              <option value="AUD">$ AUD</option>
+              <option value="CAD">$ CAD</option>
+            </select>
+            <select aria-label="Country selector" class="footer-select">
+              <option value="US">United States</option>
+              <option value="UK">United Kingdom</option>
+              <option value="IN">India</option>
+              <option value="CA">Canada</option>
+              <option value="AU">Australia</option>
+              <option value="DE">Deutschland</option>
+              <option value="FR">France</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactivity for Tabs, Wishlist and Mobile Menu -->
+  <script>
+    // Tab switching interaction
+    const tabs = document.querySelectorAll('.tab-btn');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      });
+    });
+
+    // Wishlist heart toggle
+    const wishlistBtns = document.querySelectorAll('.card-wishlist-btn');
+    wishlistBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const icon = btn.querySelector('i');
+        icon.classList.toggle('fa-regular');
+        icon.classList.toggle('fa-solid');
+        icon.classList.toggle('liked');
+      });
+    });
+
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.querySelector('.nav-menu');
+    if (mobileBtn && navMenu) {
+      mobileBtn.addEventListener('click', () => {
+        navMenu.classList.toggle('show-mobile');
+      });
+    }
+  </script>
+</body>
+</html>
